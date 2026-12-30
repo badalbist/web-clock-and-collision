@@ -1,0 +1,90 @@
+body {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    margin-top: 30px;
+}
+
+.clock {
+    width: 250px;
+    height: 250px;
+    background: white;
+    border: 8px solid orange;
+    border-radius: 50%;
+    margin: 40px auto;
+    position: relative;
+}
+
+.number {
+    position: absolute;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.number-12 {
+    top: 8px;
+    left: 115px;
+}
+
+.number-3 {
+    top: 110px;
+    right: 10px;
+}
+
+.number-6 {
+    bottom: 8px;
+    left: 120px;
+}
+
+.number-9 {
+    top: 110px;
+    left: 10px;
+}
+
+.hand {
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform-origin: bottom;
+    border-radius: 5px;
+}
+
+.hour {
+    width: 6px;
+    height: 65px;
+    background: black;
+}
+
+.minute {
+    width: 4px;
+    height: 90px;
+    background: blue;
+}
+
+.second {
+    width: 2px;
+    height: 100px;
+    background: red;
+}
+
+.center {
+    width: 12px;
+    height: 12px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#digital {
+    font-size: 35px;
+    color: orange;
+    margin-top: 20px;
+}
